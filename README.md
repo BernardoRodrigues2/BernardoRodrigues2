@@ -28,11 +28,11 @@
 
 <!-- Tabela com gráficos ampliados lado a lado -->
 <table align="center">
-  <tr>
-    <td align="center">
-      <b>Ritmo de Desenvolvimento</b><br>
+  <!-- <tr>
+    <td align="center"> -->
+      <!-- <b>Ritmo de Desenvolvimento</b><br>
       <img src="https://github-readme-activity-graph.vercel.app/graph?username=BernardoRodrigues2&bg_color=0D1117&color=FFFFFF&line=9E9E9E&point=FFFFFF&hide_border=true&title_color=0D1117&area=true&custom_title=Ritmo" width="750" alt="Ritmo" />
-    </td>
+    </td> -->
     <td align="center">
       <b>Resumo de Atividades</b><br>
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BernardoRodrigues2&theme=dark" width="700" alt="Resumo" />
